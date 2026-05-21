@@ -144,6 +144,8 @@ com.github.houbb.sensitive.word.server
 
 ## 6. 数据模型
 
+当前实际落地的数据库表结构和字段含义见 [DATABASE_SCHEMA.md](DATABASE_SCHEMA.md)。本节保留设计视角说明。
+
 ### 6.1 user_account
 
 普通用户和管理员账号统一存储，通过 `role` 区分。密码必须使用 BCrypt、Argon2 或 PBKDF2 等安全算法加密保存，禁止明文保存。
